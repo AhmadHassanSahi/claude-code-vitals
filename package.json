@@ -1,0 +1,37 @@
+{
+  "name": "claude-code-vitals",
+  "version": "1.0.0",
+  "description": "Zero-dependency statusline for Claude Code with gradient bars, smart tips, and theme support",
+  "type": "module",
+  "bin": {
+    "claude-code-vitals": "./install.mjs"
+  },
+  "files": [
+    "index.mjs",
+    "install.mjs",
+    "config.default.json"
+  ],
+  "keywords": [
+    "claude",
+    "claude-code",
+    "statusline",
+    "status-bar",
+    "cli",
+    "terminal",
+    "developer-tools",
+    "anthropic"
+  ],
+  "author": "Ahmad Hassan Sahi",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/AhmadHassanSahi/claude-code-vitals.git"
+  },
+  "homepage": "https://github.com/AhmadHassanSahi/claude-code-vitals",
+  "bugs": {
+    "url": "https://github.com/AhmadHassanSahi/claude-code-vitals/issues"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}

@@ -1,0 +1,43 @@
+{
+  "$comment": "claude-code-vitals configuration — copy to ~/.claude/vitals.config.json",
+
+  "theme": "catppuccin-mocha",
+
+  "bar": {
+    "style": "slider",
+    "width": 22
+  },
+
+  "sections": {
+    "account":  true,
+    "identity": true,
+    "gauges":   true,
+    "metrics":  true,
+    "tips":     true
+  },
+
+  "gauges": {
+    "fiveHour": true,
+    "weekly":   true,
+    "context":  true
+  },
+
+  "metrics": {
+    "cost":     true,
+    "duration": true,
+    "tokens":   true,
+    "cache":    true,
+    "lines":    true
+  },
+
+  "thresholds": {
+    "warning":  50,
+    "critical": 80
+  },
+
+  "tips": {
+    "enabled": true,
+    "builtIn": true,
+    "custom": []
+  }
+}
