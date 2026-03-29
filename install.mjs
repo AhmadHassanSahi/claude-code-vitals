@@ -60,7 +60,7 @@ function install(initConfig = false) {
 
   console.log(`\n  ${G}Done!${R} Start a new Claude Code session to see it.`);
   if (!initConfig) info(`  Customize: create ${CONFIG}`);
-  console.log(`  ${D}Docs: https://github.com/AhmadHassanSahi/claude-code-vitals${R}\n`);
+  console.log(`  ${D}Docs: https://github.com/0xahs/claude-code-vitals${R}\n`);
 }
 
 function remove() {

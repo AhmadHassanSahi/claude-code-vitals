@@ -1,7 +1,7 @@
 #!/usr/bin/env node
 // ══════════════════════════════════════════════════════════════════
 //  claude-code-vitals — Zero-dependency statusline for Claude Code
-//  https://github.com/AhmadHassanSahi/claude-code-vitals
+//  https://github.com/0xahs/claude-code-vitals
 //  License: MIT
 // ══════════════════════════════════════════════════════════════════
 
